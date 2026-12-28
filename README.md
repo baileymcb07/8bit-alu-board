@@ -1,3 +1,4 @@
+<img width="668" height="714" alt="Screenshot 2026-12-28 at 11 16 04 AM" src="https://github.com/user-attachments/assets/797f3c9b-4b7d-43c7-b18c-94487f9cc743" />
 8-Bit ALU Circuit Board:
 
 An 8-bit arithmetic logic unit (ALU) built from 74HC-series logic chips on a custom circuit board designed in KiCad. It adds, subtracts, ANDs, and ORs two 8-bit numbers set on switches, and shows the answer on LEDs. An Arduino Uno tests every input combination automatically.
