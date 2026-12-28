@@ -18,6 +18,8 @@ The adder takes three bits (A, B, and Carry-in) and outputs a Sum bit and a Carr
 
 <img width="668" height="714" alt="Breadboard 1-bit full adder" src="https://github.com/user-attachments/assets/797f3c9b-4b7d-43c7-b18c-94487f9cc743" />
 
+[Watch the demo video](https://youtube.com/shorts/u8ZpCn-fMZY?feature=share)
+
 | A | B | Carry-in | Sum | Carry-out |
 |---|---|---|---|---|
 | 0 | 0 | 0 | 0 | 0 |
