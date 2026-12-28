@@ -1,7 +1,9 @@
-8-Bit ALU Circuit Board
+8-Bit ALU Circuit Board:
+
 An 8-bit arithmetic logic unit (ALU) built from 74HC-series logic chips on a custom circuit board designed in KiCad. It adds, subtracts, ANDs, and ORs two 8-bit numbers set on switches, and shows the answer on LEDs. An Arduino Uno tests every input combination automatically.
 
-Progress
+Progress:
+
 1-bit full adder on a breadboard (December 2026): built from a 74HC86 (XOR), 74HC08 (AND), and 74HC32 (OR), and verified against all 8 truth-table cases
 KiCad schematic and PCB layout for the full 8-bit ALU
 Board assembly and Arduino Uno test harness
@@ -24,7 +26,8 @@ A	B	Carry-in	Sum	Carry-out
 1	1	1	1	1
 All 8 cases passed on the breadboard.
 
-Planned ALU operations
+Planned ALU operations:
+
 Select	Operation
 00	A + B
 01	A − B (two's complement)
